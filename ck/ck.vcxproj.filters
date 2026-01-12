@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MyForm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\MainForm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienHanhChinh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienIT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienPhapLy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienQuanLy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienSale.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienSanXuat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienTaiChinh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\Program.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="MyForm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\MainForm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVien.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienHanhChinh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienIT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienPhapLy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienQuanLy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienSale.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienSanXuat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\NhanVienTaiChinh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\PhongBan.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\MainForm.resx">
+      <Filter>Resource Files</Filter>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI.vcxproj.filters" />
+    <None Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI.vcxproj.user" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="..\..\..\gui\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI\QuanLyNhanSu_GUI.vcxproj.xml" />
+  </ItemGroup>
+</Project>
